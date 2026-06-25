@@ -1,0 +1,380 @@
+{
+  "agents-ia": [
+    {
+      "title": "My FULL OpenClaw Setup (steal my prompts!)",
+      "url": "https://www.youtube.com/watch?v=oOCN30ulVyo",
+      "upload_date": "2026-04-28T07:37:13-07:00",
+      "mini_summary_fr": "Tina détaille sa configuration complète d'OpenClaw : sélection matérielle, intégration Discord/GitHub, framework multi-agents et workflows avancés."
+    },
+    {
+      "title": "Local AI Agents In 26 Minutes",
+      "url": "https://www.youtube.com/watch?v=M-NTwkM3VwM",
+      "upload_date": "2026-04-15T06:13:28-07:00",
+      "mini_summary_fr": "Fondamentaux des agents IA locaux avec démonstrations pratiques sur OpenClaw (avec code) et Claude Cowork (sans code)."
+    },
+    {
+      "title": "8 Hour AI Agents Course in 30 Minutes (Deep Learning AI)",
+      "url": "https://www.youtube.com/watch?v=ftBWgcwvEk4",
+      "upload_date": "2025-11-08T06:01:14-08:00",
+      "mini_summary_fr": "Comparatif des principales plateformes no-code pour créer des agents IA : StackAI, Relevance AI, n8n, Flowise, Lindy et Dify, avec leurs cas d'usage."
+    },
+    {
+      "title": "Zero To Your First AI Agent In 26 Minutes (no code)",
+      "url": "https://www.youtube.com/watch?v=DV0Ln7HRyJQ",
+      "upload_date": "2025-08-19T08:45:00-07:00",
+      "mini_summary_fr": "Tutoriel pas à pas pour construire son premier agent IA sans code avec n8n, de la conception au déploiement avec guardrails et gestion d'erreurs."
+    }
+  ],
+  "vibe-coding": [
+    {
+      "title": "My Full Claude Cowork Setup (steal my workflows!)",
+      "url": "https://www.youtube.com/watch?v=gdrPkpXuNks",
+      "upload_date": "2026-05-18T08:08:17-07:00",
+      "mini_summary_fr": "Configuration complète de cowork avec Claude Code pour coder par IA : rédaction de PRD, structuration de projets et exécution de builds autonomes."
+    },
+    {
+      "title": "Claude Cowork Fundamentals In 22 Minutes",
+      "url": "https://www.youtube.com/watch?v=uGwDuvSqgYI",
+      "upload_date": "2026-05-10T07:32:47-07:00",
+      "mini_summary_fr": "Tutoriel des fondamentaux de Claude Cowork, des automatisations simples aux workflows avancés avec projets et tâches planifiées."
+    },
+    {
+      "title": "My Favourite AI Workflow Nobody Talks About",
+      "url": "https://www.youtube.com/watch?v=kKG5MDF_234",
+      "upload_date": "2026-03-17T08:20:55-07:00",
+      "mini_summary_fr": "Méthode pour créer des applications hyperspécifiques avec l'IA : cartographier un workflow personnel puis le transformer en application dédiée hébergée."
+    },
+    {
+      "title": "I Built an AI App to Make Manga (From Zero Art Skills)",
+      "url": "https://www.youtube.com/watch?v=I5y6hYfVY5o",
+      "upload_date": "2026-02-04T06:40:00-08:00",
+      "mini_summary_fr": "Tina documente la création d'une application IA pour dessiner des mangas, du scénario avec Claude au dessin généré, sans compétences en dessin."
+    },
+    {
+      "title": "MCP In 26 Minutes (Model Context Protocol)",
+      "url": "https://www.youtube.com/watch?v=kOhLoixrJXo",
+      "upload_date": "2025-10-15T07:38:05-07:00",
+      "mini_summary_fr": "Explication complète du Model Context Protocol (MCP) avec tutoriels pour construire des serveurs MCP en no-code et avec code."
+    },
+    {
+      "title": "101 AI Apps You Can Vibe Code",
+      "url": "https://www.youtube.com/watch?v=vMyk77NNJeU",
+      "upload_date": "2025-09-15T07:23:06-07:00",
+      "mini_summary_fr": "101 idées d'applications IA à créer en vibe coding, réparties en catégories : bases de données, dashboards, chatbots, coachs personnels et automatisations."
+    },
+    {
+      "title": "Building 5 AI Apps In 30 Minutes (ChatGPT + Lovable Tutorial)",
+      "url": "https://www.youtube.com/watch?v=dLxz6zDGzUQ",
+      "upload_date": "2025-07-25T08:44:30-07:00",
+      "mini_summary_fr": "Tutoriel de construction de 5 applications IA en 30 minutes avec ChatGPT et Lovable : calculatrice, toolkit freelance, dashboard financier et agent gestionnaire de tâches."
+    },
+    {
+      "title": "Vibe Coding Fundamentals In 33 minutes",
+      "url": "https://www.youtube.com/watch?v=iLCDSY2XX7E",
+      "upload_date": "2025-05-19T06:01:17-07:00",
+      "mini_summary_fr": "Introduction complète au vibe coding : principes, rédaction de PRD, versionnement GitHub, debugging et comparaison d'outils (Replit, Windsurf) avec bonnes pratiques."
+    }
+  ],
+  "ai-tools-models": [
+    {
+      "title": "Every Way To Run Open Source AI Models",
+      "url": "https://www.youtube.com/watch?v=vehYE1DfkZg",
+      "upload_date": "2026-03-24T09:30:17-07:00",
+      "mini_summary_fr": "Tour d'horizon de toutes les façons d'exécuter des modèles IA open source : en local, via API managée, sur VPS, dans le cloud ou sur appareil."
+    },
+    {
+      "title": "Every AI Model Explained",
+      "url": "https://www.youtube.com/watch?v=DsKZpgoy830",
+      "upload_date": "2026-02-27T05:00:33-08:00",
+      "mini_summary_fr": "Présentation de tous les types de modèles IA, des modèles phares (GPT 5.2, Claude Opus 4.6, Grok 4.1) aux modèles légers et spécialisés."
+    },
+    {
+      "title": "AI For Data Analysis In 21 Minutes",
+      "url": "https://www.youtube.com/watch?v=dvFDxwlT2e8",
+      "upload_date": "2025-10-26T06:01:17-07:00",
+      "mini_summary_fr": "Méthode pour utiliser l'IA en analyse de données avec le framework DIG (Describe, Introspect, Goals), des CSV aux dashboards en passant par l'automatisation de fichiers."
+    },
+    {
+      "title": "Everything Free You Can Do With Gemini",
+      "url": "https://www.youtube.com/watch?v=NDf0p5hgjvk",
+      "upload_date": "2025-10-04T11:03:31-07:00",
+      "mini_summary_fr": "Tour complet des fonctionnalités gratuites de l'écosystème Gemini/Google : AI Studio, NotebookLM, Firebase Studio et intégrations Workspace."
+    },
+    {
+      "title": "Every ChatGPT Feature In 37 Minutes",
+      "url": "https://www.youtube.com/watch?v=jS8g9cnfvTs",
+      "upload_date": "2025-09-24T10:16:04-07:00",
+      "mini_summary_fr": "Présentation exhaustive de toutes les fonctionnalités de ChatGPT : chat multimodal, projets, GPTs personnalisés, Deep Research, Codex, Sora et l'Agents SDK."
+    },
+    {
+      "title": "Everything Perplexity In 34 Minutes",
+      "url": "https://www.youtube.com/watch?v=Z5EjbBPri-c",
+      "upload_date": "2025-09-09T11:15:04-07:00",
+      "mini_summary_fr": "Présentation complète de Perplexity : recherche intelligente, Deep Research, Labs, Spaces, Tasks, connecteurs et le navigateur Comet."
+    },
+    {
+      "title": "NotebookLM In 30 Minutes",
+      "url": "https://www.youtube.com/watch?v=qbt-MFVvQQY",
+      "upload_date": "2025-08-13T04:30:54-07:00",
+      "mini_summary_fr": "Guide complet de NotebookLM pour la recherche et l'apprentissage : sources, aperçus audio, rapports et intégrations avec Deep Research, Claude et Manus."
+    },
+    {
+      "title": "101 Ways To Use AI In Your Daily Life",
+      "url": "https://www.youtube.com/watch?v=zkXonmqIBFg",
+      "upload_date": "2025-06-29T07:08:52-07:00",
+      "mini_summary_fr": "Compilation de 101 façons d'utiliser l'IA dans la vie quotidienne : productivité au travail, apprentissage, carrière, finances personnelles et relations."
+    }
+  ],
+  "coding-build": [
+    {
+      "title": "How To Learn To Code In 2026",
+      "url": "https://www.youtube.com/watch?v=oshQg1uSRvg",
+      "upload_date": "2026-03-10T07:07:49-07:00",
+      "mini_summary_fr": "Guide pour apprendre à coder en 2026 : bases du code, architecture logicielle, versionnement Git, sécurité et conteneurisation avec microservices."
+    },
+    {
+      "title": "Google Firebase Studio In 23 Minutes",
+      "url": "https://www.youtube.com/watch?v=Rd6F5wHIysM",
+      "upload_date": "2025-05-13T05:00:48-07:00",
+      "mini_summary_fr": "Tutoriel complet de Google Firebase Studio pour concevoir, coder et publier une application avec prévisualisation en direct et intégration GitHub."
+    },
+    {
+      "title": "5 Unique AI Projects (beginner to intermediate) | Python, LangChain, RAG, OpenAI, ChatGPT, ChatBot",
+      "url": "https://www.youtube.com/watch?v=ZdktXRIj0Tc",
+      "upload_date": "2024-08-16T11:39:55-07:00",
+      "mini_summary_fr": "Cinq projets IA uniques du niveau débutant à intermédiaire, utilisant Python, LangChain, RAG, GPT-4o, DALL-E, Whisper et Claude."
+    },
+    {
+      "title": "5 Unique Portfolio AI Projects (beginner to intermediate) | Python, OpenAI, ChatGPT, Langchain",
+      "url": "https://www.youtube.com/watch?v=bTYL-lFM22k",
+      "upload_date": "2023-10-21T10:07:27-07:00",
+      "mini_summary_fr": "Cinq projets IA pour portfolio, du niveau débutant à intermédiaire, avec Python, LangChain et les APIs OpenAI."
+    },
+    {
+      "title": "How to learn to code FAST using ChatGPT (it's a game changer seriously)",
+      "url": "https://www.youtube.com/watch?v=VznoKyh6AXs",
+      "upload_date": "2023-03-02T08:00:15-08:00",
+      "mini_summary_fr": "Méthode accélérée pour apprendre à coder avec ChatGPT comme tuteur : conception de plan d'étude, projets guidés et débogage assisté."
+    },
+    {
+      "title": "5 Unique Python Projects (beginner to intermediate)",
+      "url": "https://www.youtube.com/watch?v=_xf1TMs0ysk",
+      "upload_date": "2022-04-09T10:30:06-07:00",
+      "mini_summary_fr": "Présentation de 5 projets Python uniques allant du niveau débutant à intermédiaire, couvrant NFT, jeux et data science."
+    },
+    {
+      "title": "Good coding habits to start developing NOW",
+      "url": "https://www.youtube.com/watch?v=YUQ18uSrwqE",
+      "upload_date": "2021-08-27T10:00:32-07:00",
+      "mini_summary_fr": "Bonnes habitudes de codage à développer : planifier ses projets, documenter, apprendre à apprendre, prévoir du deep work."
+    },
+    {
+      "title": "Best ChatGPT Prompts to Learn Coding (the ULTIMATE method!)",
+      "url": "https://www.youtube.com/watch?v=IaA-3FdWFm8",
+      "upload_date": "2023-06-24T09:35:00-07:00",
+      "mini_summary_fr": "Les meilleurs prompts ChatGPT pour apprendre à coder : transformer l'apprentissage en jeu, déboguer, commenter et expliquer du code."
+    }
+  ],
+  "career-opportunities": [
+    {
+      "title": "Best Upcoming Jobs (2026 - 2030)",
+      "url": "https://www.youtube.com/watch?v=oDO_hTtQedQ",
+      "upload_date": "2026-01-19T03:50:01-08:00",
+      "mini_summary_fr": "Analyse des meilleurs emplois à venir (2026-2030) avec cinq grandes tendances, un framework pour trouver son job idéal et un plan d'étude pour le lifestyle business numérique."
+    },
+    {
+      "title": "The Job Market Has Changed",
+      "url": "https://www.youtube.com/watch?v=YuI2x8I8Pgw",
+      "upload_date": "2025-11-25T04:01:10-08:00",
+      "mini_summary_fr": "Analyse des mutations du marché du travail et des compétences recherchées par les entreprises, avec des conseils concrets pour trouver un emploi."
+    },
+    {
+      "title": "Screen Resumes With Me! (hiring for our team) 🐙",
+      "url": "https://www.youtube.com/watch?v=dyT_3fRcTRM",
+      "upload_date": "2024-08-28T11:58:37-07:00",
+      "mini_summary_fr": "Tina partage sa session de tri de CV pour recruter dans son équipe, avec des conseils pratiques pour les candidats."
+    },
+    {
+      "title": "How To Start Freelancing (a step by step guide)",
+      "url": "https://www.youtube.com/watch?v=utPBI1qitJU",
+      "upload_date": "2024-08-12T07:11:38-07:00",
+      "mini_summary_fr": "Guide pas à pas pour se lancer en tant que freelance, de la recherche de clients à la gestion de son activité indépendante."
+    },
+    {
+      "title": "Why You (probably) Should Not Get A Master's Degree In 2024",
+      "url": "https://www.youtube.com/watch?v=A9yKMdCT2vo",
+      "upload_date": "2024-07-29T11:37:41-07:00",
+      "mini_summary_fr": "Analyse des raisons pour lesquelles un master n'est peut-être plus le meilleur investissement en 2024, avec des alternatives pratiques."
+    },
+    {
+      "title": "How I Would Start My Career In 2024 (if I could redo over)",
+      "url": "https://www.youtube.com/watch?v=54ojPbRb9S4",
+      "upload_date": "2024-06-30T23:09:32-07:00",
+      "mini_summary_fr": "Tina partage le parcours de carrière qu'elle suivrait si elle devait recommencer en 2024, avec des alternatives aux diplômes traditionnels."
+    },
+    {
+      "title": "Why You Can't Find A Job",
+      "url": "https://www.youtube.com/watch?v=ElUtkHy3-zk",
+      "upload_date": "2024-05-31T14:01:07-07:00",
+      "mini_summary_fr": "Analyse des vraies raisons pour lesquelles les gens peinent à trouver un emploi, au-delà du cliché de la paresse."
+    },
+    {
+      "title": "Which Jobs Will Survive AI?",
+      "url": "https://www.youtube.com/watch?v=x2x8Ww7Es4s",
+      "upload_date": "2024-03-03T12:26:38-08:00",
+      "mini_summary_fr": "Exercice prospectif pour déterminer quels métiers survivront à l'IA dans les 3 à 5 prochaines années, basé sur des rapports du FMI et du WEF."
+    },
+    {
+      "title": "How Much Do AI Freelancers Make?",
+      "url": "https://www.youtube.com/watch?v=bnZAsuB_Ltk",
+      "upload_date": "2023-12-23T00:38:02-08:00",
+      "mini_summary_fr": "Analyse des revenus réels des freelances en IA sur des plateformes comme Fiverr, avec des conseils pour se lancer."
+    },
+    {
+      "title": "9 ways to make money coding (and the combo strategy I recommend)",
+      "url": "https://www.youtube.com/watch?v=d_RtvjDJGbY",
+      "upload_date": "2022-03-18T07:45:01-07:00",
+      "mini_summary_fr": "Tina détaille 9 façons de gagner de l'argent en codant (freelance, cours, YouTube, startup) et propose une stratégie combinée."
+    }
+  ],
+  "self-learn": [
+    {
+      "title": "Skills I&#39;m Learning In 2026",
+      "url": "https://www.youtube.com/watch?v=JHF2t-S2nm0",
+      "upload_date": "2026-01-05T06:12:36-08:00",
+      "mini_summary_fr": "Tina partage les trois compétences qu'elle développe en 2026 : finances personnelles, intelligence artificielle et business."
+    },
+    {
+      "title": "How I Learn Things Really Fast (with AI)",
+      "url": "https://www.youtube.com/watch?v=TUalmf9bByA",
+      "upload_date": "2025-11-19T05:15:04-08:00",
+      "mini_summary_fr": "Tina présente son framework d'apprentissage en cinq étapes — objectif, recherche, préparation, compréhension, implémentation — accéléré par l'IA."
+    },
+    {
+      "title": "Science Based Learning Strategies In 16 Minutes",
+      "url": "https://www.youtube.com/watch?v=2X4EKHL5g1Y",
+      "upload_date": "2025-02-24T09:02:24-08:00",
+      "mini_summary_fr": "Stratégies d'apprentissage basées sur la science pour apprendre plus vite et mieux."
+    },
+    {
+      "title": "Learn To Learn In 25 Minutes",
+      "url": "https://www.youtube.com/watch?v=EhhUIrLvX34",
+      "upload_date": "2024-11-27T06:59:38-08:00",
+      "mini_summary_fr": "Résumé du cours 'Learning How To Learn' (15h) en 25 minutes : modes focus/diffus, chunking, rappel, interleaving et techniques anti-procrastination."
+    },
+    {
+      "title": "Andrew Ng's 3 Week Intro AI Course in 25 Minutes| Deep Learning AI",
+      "url": "https://www.youtube.com/watch?v=qpWqrIsaKwo",
+      "upload_date": "2024-10-22T06:01:07-07:00",
+      "mini_summary_fr": "Résumé express en 25 minutes du cours d'introduction à l'IA générative d'Andrew Ng (Deep Learning AI), conçu pour durer 3 semaines."
+    },
+    {
+      "title": "10 Principles To Learn Anything",
+      "url": "https://www.youtube.com/watch?v=QqLEfZXPdU4",
+      "upload_date": "2024-09-08T07:00:31-07:00",
+      "mini_summary_fr": "Dix principes issus du livre Ultralearning de Scott Young pour apprendre n'importe quel sujet efficacement, avec des prompts pratiques."
+    },
+    {
+      "title": "Study With Me Using GPT-4o",
+      "url": "https://www.youtube.com/watch?v=a-xiUiKIxBA",
+      "upload_date": "2024-06-20T06:00:01-07:00",
+      "mini_summary_fr": "Tina teste l'utilisation de GPT-4o comme compagnon d'étude multimodal pour voir si l'IA peut rendre ses sessions plus rapides et productives."
+    },
+    {
+      "title": "Making My New Self Study Plan",
+      "url": "https://www.youtube.com/watch?v=XZvG0hI0dpA",
+      "upload_date": "2024-05-26T09:32:04-07:00",
+      "mini_summary_fr": "Tina construit son nouveau plan d'auto-apprentissage pour se remettre sérieusement à étudier et structurer ses objectifs."
+    },
+    {
+      "title": "How To Make The ULTIMATE Self Study Plan With ChatGPT (step by step prompting guide)",
+      "url": "https://www.youtube.com/watch?v=SDIrnL6nUkE",
+      "upload_date": "2024-09-22T09:42:11-07:00",
+      "mini_summary_fr": "Guide pas à pas pour créer un plan d'auto-apprentissage efficace avec ChatGPT, incluant une séquence de prompts prête à l'emploi."
+    },
+    {
+      "title": "Techniques I use to be more disciplined and CONSISTENTLY study (with a full time job)",
+      "url": "https://www.youtube.com/watch?v=SrJzxalevjY",
+      "upload_date": "2022-02-03T07:30:03-08:00",
+      "mini_summary_fr": "Techniques mentales pour être plus discipliné et étudier régulièrement avec un emploi à temps plein."
+    },
+    {
+      "title": "How I consistently study with a full time job (9 months in and still going strong)",
+      "url": "https://www.youtube.com/watch?v=INymz5VwLmk",
+      "upload_date": "2021-10-09T11:30:21-07:00",
+      "mini_summary_fr": "Comment Tina a réussi à étudier régulièrement pendant 9 mois avec un emploi à temps plein, illustré avec Naruto."
+    }
+  ],
+  "finance": [
+    {
+      "title": "Investing In 52 Minutes",
+      "url": "https://www.youtube.com/watch?v=lL7CarkGcRA",
+      "upload_date": "2025-12-16T07:35:01-08:00",
+      "mini_summary_fr": "Résumé complet d'un cours d'investissement couvrant la diversification, les ETF, les actions, les obligations, les cryptomonnaies et le rééquilibrage de portefeuille."
+    },
+    {
+      "title": "Budgeting In 26 Minutes",
+      "url": "https://www.youtube.com/watch?v=Jkf5pTLTTFY",
+      "upload_date": "2025-01-31T08:06:00-08:00",
+      "mini_summary_fr": "Introduction à la budgétisation personnelle en 26 minutes."
+    },
+    {
+      "title": "Financial Literacy In 63 Minutes",
+      "url": "https://www.youtube.com/watch?v=ouvbeb2wSGA",
+      "upload_date": "2025-01-01T11:00:26-08:00",
+      "mini_summary_fr": "Résumé du cours de littératie financière de Khan Academy (30h) en 1h, couvrant budget, crédit, investissements, retraite, impôts, banque et logement."
+    }
+  ],
+  "prompts-context": [
+    {
+      "title": "Context Engineering Clearly Explained",
+      "url": "https://www.youtube.com/watch?v=jLuwLJBQkIs",
+      "upload_date": "2025-08-01T08:49:53-07:00",
+      "mini_summary_fr": "Tina explique le context engineering, au-delà du prompt engineering, et comment l'utiliser pour construire des agents IA plus performants via la gestion avancée du contexte."
+    },
+    {
+      "title": "Google&#39;s 9 Hour AI Prompt Engineering Course In 20 Minutes",
+      "url": "https://www.youtube.com/watch?v=p09yRj47kNM",
+      "upload_date": "2024-12-09T05:30:33-08:00",
+      "mini_summary_fr": "Résumé du cours de 9h de Google sur le prompt engineering : fondamentaux, méthodes d'itération, prompting multimodal, exemples concrets et techniques avancées pour agents IA."
+    }
+  ],
+  "productivity-execution": [
+    {
+      "title": "How To Unlock Your Hidden Potential (pareto principle 🧠)",
+      "url": "https://www.youtube.com/watch?v=oYdGiqwLsas",
+      "upload_date": "2023-11-07T07:09:30-08:00",
+      "mini_summary_fr": "Comment utiliser le principe de Pareto (80/20) pour débloquer son potentiel caché et maximiser ses résultats avec un minimum d'effort."
+    },
+    {
+      "title": "How to save a half-wasted day🥲",
+      "url": "https://www.youtube.com/watch?v=uQmjcGGCPGA",
+      "upload_date": "2022-04-05T09:00:25-07:00",
+      "mini_summary_fr": "Conseils pour sauver une journée à moitié gâchée et retrouver sa productivité quand on n'est pas en forme."
+    },
+    {
+      "title": "The one habit that will change your life",
+      "url": "https://www.youtube.com/watch?v=QlFV7LNPBEM",
+      "upload_date": "2021-12-30T19:15:01-08:00",
+      "mini_summary_fr": "Explication des habitudes clés (keystone habits) qui changent la vie, illustrées avec Naruto."
+    },
+    {
+      "title": "how to PROPERLY make a vision board | law of attraction in 2022",
+      "url": "https://www.youtube.com/watch?v=deIUUboTeig",
+      "upload_date": "2021-12-26T09:30:02-08:00",
+      "mini_summary_fr": "Guide pour créer un tableau de vision et fixer des objectifs SMART qui se réalisent."
+    },
+    {
+      "title": "The scoreboard I use to achieve my goals (science backed)",
+      "url": "https://www.youtube.com/watch?v=KAVw910mIrI",
+      "upload_date": "2021-11-28T11:44:20-08:00",
+      "mini_summary_fr": "Système de tableau de bord (scoreboard) pour atteindre ses objectifs, basé sur des principes scientifiques."
+    },
+    {
+      "title": "my simple weekly planning routine (that actually works)",
+      "url": "https://www.youtube.com/watch?v=_5jlPHUWvpQ",
+      "upload_date": "2021-11-03T11:08:00-07:00",
+      "mini_summary_fr": "Routine simple de planification hebdomadaire en 6 étapes pour réduire l'anxiété et être plus productif."
+    }
+  ]
+}

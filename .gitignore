@@ -1,0 +1,25 @@
+.DS_Store
+**/.DS_Store
+.env*
+.openclaw/
+.netlify/
+.agents/
+node_modules/
+
+# Agent config files
+AGENTS.md
+BOOTSTRAP.md
+BRIEF.md
+HEARTBEAT.md
+IDENTITY.md
+SOUL.md
+TODO.md
+TOOLS.md
+USER.md
+
+# Debug artifacts
+collision-debug-map.png
+current-screenshot.png
+current-screenshot-zoomedout.png
+tmp-tina-game.png
+make_transparent.py
